@@ -9,7 +9,7 @@
     "@connectrpc/grpcreflect": "*",
     "grpcreflect-example": "*",
     "grpcreflect-runtime-tests": "*",
-    "@types/node": "26.6.6",
-    "typescript": "6.0.x"
+    "@types/node": "26.6.11",
+    "typescript": "7.0.x"
   }
 }
